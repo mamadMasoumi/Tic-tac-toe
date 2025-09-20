@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+}
+
+.game-board {
+    border: 1px solid white;
+    width: 500px;    
+    height: 500px;
+    display: flex;
+    flex-direction: column;  
+}
+
+.line {
+    display: flex;
+    flex: 1;
+}
+
+.cell {
+    flex: 1;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#cell11 {
+    border-right: 3px solid black;
+    border-bottom: 3px solid black;
+}
+
+#cell12 {
+    border-left: 3px solid black;
+    border-right: 3px solid black;
+    border-bottom: 3px solid black;
+}
+
+#cell13 {
+    border-left: 3px solid black;
+    border-bottom: 3px solid black;
+}
+
+#cell21 {
+    border-top: 3px solid black;
+    border-right: 3px solid black;
+    border-bottom: 3px solid black;
+}
+
+#cell22 {
+    border: 3px solid black;
+}
+
+#cell23 {
+    border-top: 3px solid black;
+    border-left: 3px solid black;
+    border-bottom: 3px solid black;
+}
+
+#cell31 {
+    border-top: 3px solid black;
+    border-right: 3px solid black;
+}
+
+#cell32 {
+    border-top: 3px solid black;
+    border-left: 3px solid black;
+    border-right: 3px solid black;
+}
+
+#cell33 {
+    border-left: 3px solid black;
+    border-top: 3px solid black;
+}
+
+#status {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 36px;
+}
+
+div.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.btn {
+    width: 120px;
+    height: 40px;
+    font-size: 16px;
+    background-color: #6bd53e;
+    border-radius: 8px;
+    outline: 0;
+    border: 0;
+    color: #231e1e;
+    cursor: pointer;
+}
+
+.btn:hover {
+    transform: scale(1.1);
+}
+
+.img {
+    width: 130px;
+    height: 130px;
+}

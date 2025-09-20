@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe</title>
+    <link rel="stylesheet" href="./style/style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- win/lose status -->
+        <div class="status" id="status"></div>
+        
+        <!-- game board -->
+        <div class="game-board">
+            <div class="line" id="line1">
+                <div class="cell" id="cell11"></div>
+                <div class="cell" id="cell12"></div>
+                <div class="cell" id="cell13"></div>
+            </div>
+            <div class="line" id="line2">
+                <div class="cell" id="cell21"></div>
+                <div class="cell" id="cell22"></div>
+                <div class="cell" id="cell23"></div>
+            </div>
+            <div class="line" id="line3">
+                <div class="cell" id="cell31"></div>
+                <div class="cell" id="cell32"></div>
+                <div class="cell" id="cell33"></div>
+            </div>
+        </div>
+        
+        <!-- reset button -->
+        <div class="buttons">
+            <button type="button" class="btn" id="start-btn">Start</button>
+            <button type="button" class="btn" id="reset-btn">Reset</button>
+        </div>
+    </div>
+
+
+    <script src="./script/script.js"></script>
+</body>
+</html>
